@@ -3,11 +3,12 @@ Ensuring accessibility in our UI components helps make our applications more inc
 ---
 This guide provides accessibility fixes for common MUI components.
 
-### [`Select`](https://mui.com/material-ui/react-select/?srsltid=AfmBOooNGlTgs56J84rHVSvOvOEtekTKRIm-xaY-pk3w10rT6QCo6aFW) Component (Fixing Missing Form Label) 
-#### ❌ Problem:
+### Missing Form Label
+#### [`Select`](https://mui.com/material-ui/react-select/?srsltid=AfmBOooNGlTgs56J84rHVSvOvOEtekTKRIm-xaY-pk3w10rT6QCo6aFW) Component 
+##### ❌ Problem:
 The `<Select>` component is missing a proper label, making it inaccessible for screen readers.
 
-#### ✅ Solution:
+##### ✅ Solution:
 Use an `InputLabel` with `htmlFor` and ensure the `Select` has `inputProps` with an `id`.
 ```tsx
 <FormControl>
