@@ -4,7 +4,7 @@ Ensuring accessibility in our UI components helps make our applications more inc
 This guide provides accessibility fixes for common MUI components.
 
 ### Missing Form Label
-#### [`Select`](https://mui.com/material-ui/react-select/?srsltid=AfmBOooNGlTgs56J84rHVSvOvOEtekTKRIm-xaY-pk3w10rT6QCo6aFW) Component 
+#### [`Select`](https://mui.com/material-ui/react-select/?srsltid=AfmBOooNGlTgs56J84rHVSvOvOEtekTKRIm-xaY-pk3w10rT6QCo6aFW)
 Use an `InputLabel` with `htmlFor` and ensure the `Select` has `inputProps` with an `id`.
 ```tsx
 <FormControl>
@@ -18,7 +18,7 @@ Use an `InputLabel` with `htmlFor` and ensure the `Select` has `inputProps` with
 ```
 
 ### Broken ARIA Labels in Dialog Components
-#### Dialog
+#### [Dialog](https://mui.com/material-ui/react-dialog/?srsltid=AfmBOoofkyNIadF5HpSW6AqJl7Kg2zXbEau1fRNCLlNTP_TD7DBkBRU6)
 Add a aria-labelledby to the Dialog and a DialogTitle. If you don't want the DialogTitle to be physically displayed add sx={{ display: 'none' }}
 
 ```tsx
