@@ -18,7 +18,7 @@ Use an `InputLabel` with `htmlFor` and ensure the `Select` has `inputProps` with
 ```
 
 ### Broken ARIA Labels in Dialog Components
-#### [Dialog](https://mui.com/material-ui/react-dialog/?srsltid=AfmBOoofkyNIadF5HpSW6AqJl7Kg2zXbEau1fRNCLlNTP_TD7DBkBRU6)
+#### [`Dialog`](https://mui.com/material-ui/react-dialog/?srsltid=AfmBOoofkyNIadF5HpSW6AqJl7Kg2zXbEau1fRNCLlNTP_TD7DBkBRU6)
 Add a aria-labelledby to the Dialog and a DialogTitle. If you don't want the DialogTitle to be physically displayed add sx={{ display: 'none' }}
 
 ```tsx
