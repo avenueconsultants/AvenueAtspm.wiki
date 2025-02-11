@@ -28,17 +28,7 @@ Add a aria-labelledby to the Dialog and a DialogTitle. If you don't want the Dia
 <Dialog
   open={open}
   onClose={onClose}
-  fullScreen
-  maxWidth="md"
   aria-labelledby="route-popup-title"
-  PaperProps={{
-    sx: {
-      height: '100%',
-      width: '100%',
-      margin: 'auto',
-      maxWidth: 'lg',
-    },
-  }}
 >
   <DialogTitle sx={{ display: 'none' }} id="route-popup-title">
     Route Popup
